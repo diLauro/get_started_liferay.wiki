@@ -1,1 +1,1 @@
-Welcome to the get_started_liferay wiki!
+Meu guia para instalação e utilização básica do Liferay
