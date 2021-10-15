@@ -1,6 +1,6 @@
 # Processo de Instalação
 
-## Terminal Git Bash  
+## Manual / Via Terminal
 
 1. Criar ( no C: ) as Pastas Liferay e bundle:
 * Na unidade C abrir o Git Bash
