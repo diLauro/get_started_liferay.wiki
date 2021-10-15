@@ -4,7 +4,7 @@
 
 2. Acesse a pasta do raiz do projeto (C:/Liferay)
 
-3. Execulte `yo liferay-theme`
+3. Execute `yo liferay-theme`
 
 4. Responda as perguntas com informações de seu tema
 
