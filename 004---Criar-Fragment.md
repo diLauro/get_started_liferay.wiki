@@ -1,0 +1,20 @@
+# Criar Fragment
+
+## Criar Fragmento
+
+1. Executar script `yo liferay-fragments`
+
+2. Responder as perguntas para criação
+
+3. Dentro da pasta do Fragments - Collection: `yo liferay-fragments:collection`
+
+4. Dentro da pasta da Collection - Fragment: `yo liferay-fragments:fragment`
+
+Attributos:  `data-lft-editable`
+
+Elements Includes:   
+* Text: `data-lft-editable-type="rich-text"`
+* Text: `data-lft-editable-type="text"`
+* Images: `data-lft-editable-type="images"`
+* Liks: `data-lft-editable-type="link"`
+* HTML: `data-lft-editable-type="html"`
