@@ -7,7 +7,7 @@
 * `mkdir -p Liferay/bundle`
 
 2. Baixar Liferay no site oficial na basta C:/Liferay/bundle (https://bit.ly/3aJeY8c):
-* `Bundle with Tomcat (tar.gz)`
+* 'Bundle with Tomcat (tar.gz)'
 
 3. Utilize o Git Bash para descompactar o arquivo:
 * Abra a pasta bundle: `cd Liferay/bundle/`
