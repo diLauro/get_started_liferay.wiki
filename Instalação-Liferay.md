@@ -2,9 +2,26 @@
 
 ## Terminal Git Bash  
 
-1. Baixar Liferay no site oficial (https://bit.ly/3aJeY8c)
+1. Criar ( no C: ) as Pastas Liferay e bundle:
+* Na unidade C abrir o Git Bash
+* `mkdir -p Liferay/bundle`
 
-2.   
+2. Baixar Liferay no site oficial na basta C:/Liferay/bundle (https://bit.ly/3aJeY8c):
+* `Bundle with Tomcat (tar.gz)`
+
+3. Utilize o Git Bash para descompactar o arquivo:
+* Abra a pasta bundle: `cd Liferay/bundle/`
+* `tar -xvzf {colocar-nome-do-tar.gz-baixado}`
+
+4. Abra o PowerShell na pasta "liferay-ce-portal/tomcat-x.x.xx/bin", de acordo com seu projeto:
+* cd liferay-ce-portal/tomcat-x.x.xx/bin/
+
+5. Inicie o Servidor Local:
+* startup.bat run
+
+6. Após o carregamento completo do servidor, acesse no navegar o localhost (localhost:8080)
+
+
 
 
 
