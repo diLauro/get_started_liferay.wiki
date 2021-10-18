@@ -9,9 +9,9 @@
 
 2. Responder as perguntas para criação
 
-3. Dentro da pasta do Fragments - Collection: `yo liferay-fragments:collection`
+3. Dentro da pasta do Fragments - Collection: `yo liferay-fragments:collection` ou `npm run add-collection`
 
-4. Dentro da pasta da Collection - Fragment: `yo liferay-fragments:fragment`
+4. Dentro da pasta da Collection - Fragment: `yo liferay-fragments:fragment` ou `npm run add-fragment`
 
 Attributos:  `data-lft-editable`
 
