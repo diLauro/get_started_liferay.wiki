@@ -1,5 +1,8 @@
 # Criar Fragment
 
+> Nescessário ter instalado Generator Liferay Fragments - vide 
+
+ 
 ## Criar Fragmento
 
 1. Executar script `yo liferay-fragments`
@@ -18,3 +21,8 @@ Elements Includes:
 * Images: `data-lft-editable-type="images"`
 * Liks: `data-lft-editable-type="link"`
 * HTML: `data-lft-editable-type="html"`
+
+## Importar Fragmento
+
+1. `yo liferay-fragments:import` ou `npm run import`
+
