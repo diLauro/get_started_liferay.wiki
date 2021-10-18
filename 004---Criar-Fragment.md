@@ -1,6 +1,6 @@
 # Criar Fragment
 
-> Nescessário ter instalado Generator Liferay Fragments - vide 
+> Nescessário ter instalado Generator Liferay Fragments - vide [Pré Requisitos](https://github.com/diLauro/get_started_liferay/wiki/001---Confirgura%C3%A7%C3%B5es---Pr%C3%A9-requisito)
 
  
 ## Criar Fragmento
